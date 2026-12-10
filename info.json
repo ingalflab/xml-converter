@@ -1,0 +1,6 @@
+{
+  "accent": "#38bdf8",
+  "icon": "Icona.png",
+  "description": "Utility per convertire e gestire facilmente file TX in XML.",
+  "badges": ["XML", "Converter", "Open Source"]
+}
